@@ -42,6 +42,12 @@ This project uses Machine Learning to predict whether a user will click on an ad
 - Best Tested K: 17
 - Accuracy: 97.5%
 
+### Accuracy vs K
+
+The following graph shows the accuracy for different K values.
+
+![KNN Accuracy Graph](knn_accuracy.png)
+
 ### Classification Report
 
 | Metric | Class 0 | Class 1 |
